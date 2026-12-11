@@ -4,19 +4,16 @@
 [![rank](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/sw897636-web/dog-yelp-review-20261211/rank.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
 [![reward](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/sw897636-web/dog-yelp-review-20261211/reward.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
 
-A one-line review of the human, written from the dog's side of the
-household: praise lands in the wrong places, suspicion lands on the
-loyal resident, and yet the arrangement is renewed anyway.
+An entry for the [make.fun](https://make.fun) bounty "Your Dog's One-Line Yelp Review of Living With You".
 
 ## Entry
 
-★★★☆☆ He tells the GPS "good girl" for one left turn to Grandma's, but six years of leaving the recliner alone gets "what did you do?" He shares his Friday fries. Lease renewed.
+★★★☆☆ He tells the GPS "good girl" for one left turn, but six years of me not eating the couch gets "what did you do?" He shares his fries, so I'm renewing the lease.
 
-## Run
+## How to run
 
-```sh
+```bash
 python3 main.py
 ```
 
-Writes the entry line to `$MAKEFUN_OUTPUT_DIR/entry.txt`
-(default `/output/entry.txt`). Pure Python standard library.
+This writes the entry line to `entry.txt` in the directory given by the `MAKEFUN_OUTPUT_DIR` environment variable (default `/output`).
