@@ -4,12 +4,19 @@
 [![rank](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/sw897636-web/dog-yelp-review-20261211/rank.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
 [![reward](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/sw897636-web/dog-yelp-review-20261211/reward.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
 
-A make.fun bounty entry: a program that writes one line (at most 199 characters) — a Yelp-style review of living with its owner, from the dog's point of view — to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
+A one-line review of the human, written from the dog's side of the
+household: praise lands in the wrong places, suspicion lands on the
+loyal resident, and yet the arrangement is renewed anyway.
 
-Run it with:
+## Entry
+
+★★★☆☆ He tells the GPS "good girl" for one left turn to Grandma's, but six years of leaving the recliner alone gets "what did you do?" He shares his Friday fries. Lease renewed.
+
+## Run
 
 ```sh
 python3 main.py
 ```
 
-Pure Python standard library, deterministic output. `entry.txt` in this repo is a static copy of the line.
+Writes the entry line to `$MAKEFUN_OUTPUT_DIR/entry.txt`
+(default `/output/entry.txt`). Pure Python standard library.
